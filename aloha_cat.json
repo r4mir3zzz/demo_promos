@@ -1,0 +1,5006 @@
+[
+    {
+        "ID": 308,
+        "NOMBRE": "CR Americana Familia",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 550,
+        "NOMBRE": "CR 14\" Vegetariana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1022,
+        "NOMBRE": "Todo Menos Ingre",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 99,
+        "NOMBRE": "Pizza 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 628,
+        "NOMBRE": "CB Halloween 14\"",
+        "DESCRIPCION": "CB Halloween 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 175,
+        "NOMBRE": "Cupon B/K 14\"14TH\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 194,
+        "NOMBRE": "Comb L Beb + Soda",
+        "DESCRIPCION": "Comb L Beb + Soda",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 254,
+        "NOMBRE": "Salsa Ajo",
+        "DESCRIPCION": "Cup Salsa Garlic",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 726,
+        "NOMBRE": "PIZZA 10 TR Resuelve",
+        "DESCRIPCION": "PIZZA 10 TR Resuelve",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 283,
+        "NOMBRE": "14 14TH Works",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 651,
+        "NOMBRE": "PIZZA 14 SC PR CL",
+        "DESCRIPCION": "PIZZA 14 SC PR CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1405,
+        "NOMBRE": "SUPER3X2 14\"",
+        "DESCRIPCION": "SUPER3X2 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 545,
+        "NOMBRE": "16\" Boom Jamon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 322,
+        "NOMBRE": "Bebidas (355ml)",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 357,
+        "NOMBRE": "Bebidas (355ml 16oz)",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 729,
+        "NOMBRE": "Coca Orig 2Lts",
+        "DESCRIPCION": "Coca Orig 2Lts",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 107,
+        "NOMBRE": "Pizza 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 423,
+        "NOMBRE": "12\" ChkBBQ",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 715,
+        "NOMBRE": "14\" PR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 731,
+        "NOMBRE": "super trio ATC 12",
+        "DESCRIPCION": "super trio ATC 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 641,
+        "NOMBRE": "CT Pizza Dia 12\"",
+        "DESCRIPCION": "Pizza del dia CityMall",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 630,
+        "NOMBRE": "FT -25% 14\" CL",
+        "DESCRIPCION": "FT -25% 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 79,
+        "NOMBRE": "",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 371,
+        "NOMBRE": "14\" Italiana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1302,
+        "NOMBRE": "TheWorks50%off",
+        "DESCRIPCION": "the works 50%off 01-05-2022",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 177,
+        "NOMBRE": "Bebidas 2Lts",
+        "DESCRIPCION": "Bebidas 2Lts",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 586,
+        "NOMBRE": "Fav Papa 14\"",
+        "DESCRIPCION": "Fav Papa 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 565,
+        "NOMBRE": "CHK Parmesan",
+        "DESCRIPCION": "CHK Parmesan",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 81,
+        "NOMBRE": "Bacon cheese fam",
+        "DESCRIPCION": "entrada promo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 664,
+        "NOMBRE": "12 ATC Clasicas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 161,
+        "NOMBRE": "Combo Free Card Past",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 391,
+        "NOMBRE": "8\" CYO Pepp&Cheess",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 652,
+        "NOMBRE": "PIZZA 14 BQ PR",
+        "DESCRIPCION": "PIZZA 14 BQ PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 739,
+        "NOMBRE": "Yuplon NiñosCoGratis",
+        "DESCRIPCION": "Yuplon NiñosComenGratis",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 621,
+        "NOMBRE": "8\" CMB Gamer",
+        "DESCRIPCION": "8\" CMB Gamer",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 483,
+        "NOMBRE": "PapaFlash 12\" TODO",
+        "DESCRIPCION": "PapaFlash 12\" TODO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 558,
+        "NOMBRE": "LateNite 14\" ESP",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 745,
+        "NOMBRE": "Bebidas Mega Box IN",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 446,
+        "NOMBRE": "14\" Hawaiian/Vegan",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 646,
+        "NOMBRE": "PIZZA 12TODO CL+PR",
+        "DESCRIPCION": "PIZZA 12 TODO CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 86,
+        "NOMBRE": "Pizza 12\" y 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 10,
+        "NOMBRE": "Toppings",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 514,
+        "NOMBRE": "PapaFlash 14\" Clas",
+        "DESCRIPCION": "PapaFlash 14\" Clas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 678,
+        "NOMBRE": "Pizza del mes ATC14\"",
+        "DESCRIPCION": "Pizza del mes ATC14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 33,
+        "NOMBRE": "2x1 14\"",
+        "DESCRIPCION": "Pizzas 2x1 par a16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 253,
+        "NOMBRE": "14\" 14\" TH Day",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 620,
+        "NOMBRE": "Acomp CinaRoll4u",
+        "DESCRIPCION": "Acomp CinaRoll4u",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 380,
+        "NOMBRE": "2x1 14\" Agregadores",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 420,
+        "NOMBRE": "Veganas 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 512,
+        "NOMBRE": "Pizza 14\" Premium",
+        "DESCRIPCION": "Pizzas de masa tradicional",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 617,
+        "NOMBRE": "CrazyPizza - 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 381,
+        "NOMBRE": "2x1 12\" Agregadores",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 212,
+        "NOMBRE": "Luch Pack",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 103,
+        "NOMBRE": "Pizza 11\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 467,
+        "NOMBRE": "AGG 12\" PR",
+        "DESCRIPCION": "AGG 12\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 759,
+        "NOMBRE": "AGG Combo Lunch 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 53,
+        "NOMBRE": "Wing Especial",
+        "DESCRIPCION": "promocion especial",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 341,
+        "NOMBRE": "Cafe 8oz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 346,
+        "NOMBRE": "CR Pizza Corazon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 595,
+        "NOMBRE": "Lo Mejor Papá 14\"",
+        "DESCRIPCION": "Lo Mejor para Papá 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 663,
+        "NOMBRE": "Pizzas 10\"",
+        "DESCRIPCION": "Pizzas 10\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 289,
+        "NOMBRE": "12\" SD M Jul SP AL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 5,
+        "NOMBRE": "Postres",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 272,
+        "NOMBRE": "Soda Vaso",
+        "DESCRIPCION": "Soda Vaso",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 708,
+        "NOMBRE": "Pizza 12\" Clasicas",
+        "DESCRIPCION": "Pizzas de masa tradicional",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1014,
+        "NOMBRE": "14\"14TH\"no CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 275,
+        "NOMBRE": "14 SD G Jun SP",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 528,
+        "NOMBRE": "Mega Familiar 16\"",
+        "DESCRIPCION": "Mega Familiar 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 584,
+        "NOMBRE": "Acompaña 4pc Rolls",
+        "DESCRIPCION": "Acompaña 4pc Rolls/Knots",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 591,
+        "NOMBRE": "Banque Futbolero 14\"",
+        "DESCRIPCION": "Banquete Futbolero 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 173,
+        "NOMBRE": "Soda 2lts cupon",
+        "DESCRIPCION": "Soda para cupones 2016",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1210,
+        "NOMBRE": "Sobre Panini",
+        "DESCRIPCION": "Sobre Panini",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 294,
+        "NOMBRE": "Pizza 12\" TH",
+        "DESCRIPCION": "Pizza 12\" TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 89,
+        "NOMBRE": "Usa Meats 16",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 197,
+        "NOMBRE": "Art Abierto",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 659,
+        "NOMBRE": "PIZZA 14 CL",
+        "DESCRIPCION": "PIZZA 14 CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 171,
+        "NOMBRE": "Pizza 8\" Creada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 40,
+        "NOMBRE": "BALON",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 627,
+        "NOMBRE": "8\" st breadsticks",
+        "DESCRIPCION": "8\" st breadsticks",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 470,
+        "NOMBRE": "AGG 12\" CL",
+        "DESCRIPCION": "AGG 12\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 41,
+        "NOMBRE": "Postre",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 650,
+        "NOMBRE": "PIZZA 14 BQ PR CL",
+        "DESCRIPCION": "PIZZA 14 BQ PR CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 542,
+        "NOMBRE": "CR Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 166,
+        "NOMBRE": "Pizza 14\"PromCritica",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 208,
+        "NOMBRE": "Entrada Papa Snack",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 11,
+        "NOMBRE": "Specialties",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 335,
+        "NOMBRE": "CR Bebidas Vaso",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 333,
+        "NOMBRE": "CR Nov Duo G",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 594,
+        "NOMBRE": "Bebidas (355ml 16oz)",
+        "DESCRIPCION": "Bebidas (355ml 16oz) 2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 523,
+        "NOMBRE": "BigCombo 12",
+        "DESCRIPCION": "BigCombo 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 419,
+        "NOMBRE": "12\" BQ Six Cheese",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 522,
+        "NOMBRE": "Postres BigCombo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 323,
+        "NOMBRE": "UE PizzaMes 12\"ATC",
+        "DESCRIPCION": "UE PizzaMes 12\"ATC",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 221,
+        "NOMBRE": "Papa Lunch Lunes",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 639,
+        "NOMBRE": "Pizza 8\" + PPD",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1020,
+        "NOMBRE": "P Mes Mayo 14\"14TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 408,
+        "NOMBRE": "3-2-1 Ing 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 526,
+        "NOMBRE": "16\" Six Cheese",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 508,
+        "NOMBRE": "12\" Pepperoni/ Queso",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 297,
+        "NOMBRE": "2X1 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 772,
+        "NOMBRE": "TikTok Sticks",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 440,
+        "NOMBRE": "16\" Philly",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 437,
+        "NOMBRE": "Cervezas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 299,
+        "NOMBRE": "CR Garlic Knots",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 479,
+        "NOMBRE": "PapadiasVega",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 316,
+        "NOMBRE": "CR Cheesestick 16u",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 150,
+        "NOMBRE": "Postre Comb Familiar",
+        "DESCRIPCION": "Postre Comb Familiar",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 60,
+        "NOMBRE": "LUNCH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 758,
+        "NOMBRE": "Viernes de Pizza PR",
+        "DESCRIPCION": "Viernes de Pizza 14 PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 396,
+        "NOMBRE": "3-2-1 Ing 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 393,
+        "NOMBRE": "12\" Clas Pepp&Cheess",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 459,
+        "NOMBRE": "Classic 14\"",
+        "DESCRIPCION": "Classic 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 389,
+        "NOMBRE": "FutbolMania 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1005,
+        "NOMBRE": "OLO",
+        "DESCRIPCION": "OLO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 268,
+        "NOMBRE": "Pizzas 14y14TH",
+        "DESCRIPCION": "Pizzas 14y14TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 507,
+        "NOMBRE": "Masas de 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 135,
+        "NOMBRE": "Mundial de  pizza14",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 231,
+        "NOMBRE": "Chee+Potato+PeppeRol",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 700,
+        "NOMBRE": "Pizza 8\" CL",
+        "DESCRIPCION": "Pizza 8\" CLASICA",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 18,
+        "NOMBRE": "Wings Promo SB",
+        "DESCRIPCION": "wings",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 649,
+        "NOMBRE": "PIZZA 12 BQ PR CL",
+        "DESCRIPCION": "PIZZA 12 BQ PR CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 144,
+        "NOMBRE": "Pizza 8\" Martes",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 648,
+        "NOMBRE": "PIZZA 12 BQ PR",
+        "DESCRIPCION": "PIZZA 12 BQ PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 223,
+        "NOMBRE": "Ing LTO Borde queso",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 519,
+        "NOMBRE": "Classic 14\" 3x1",
+        "DESCRIPCION": "Classic 14\" 3x1",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 43,
+        "NOMBRE": "2x1 14\" 1ing",
+        "DESCRIPCION": "Pizzas 2x1 para14\"1ing",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 711,
+        "NOMBRE": "PIZZAS BQSC 14\" TODA",
+        "DESCRIPCION": "PIZZAS BQSC 14\" TODAS",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 373,
+        "NOMBRE": "14\" Spinach Alfredo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 31,
+        "NOMBRE": "PIZZAS14 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 122,
+        "NOMBRE": "Bebidas 2.25L/2.5L",
+        "DESCRIPCION": "Bebidas 2.25L/2.5L",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 625,
+        "NOMBRE": "Combo SOS 2",
+        "DESCRIPCION": "Combo Aldeas SOS 2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 458,
+        "NOMBRE": "Premium 14\"",
+        "DESCRIPCION": "Premium 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 374,
+        "NOMBRE": "Acomp. Clasicos",
+        "DESCRIPCION": "Acomp. Clasicos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 418,
+        "NOMBRE": "14\" BQ Six Cheese",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 671,
+        "NOMBRE": "PIZZA TH 14\" CL",
+        "DESCRIPCION": "SOLO PIZZA TH 14\"CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 710,
+        "NOMBRE": "PIZZA CL+PR 10\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 539,
+        "NOMBRE": "Pizza 14\" Clasica",
+        "DESCRIPCION": "Pizza 14\" Clasica",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 537,
+        "NOMBRE": "Bebidas(16oz)+Cafe 8",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 132,
+        "NOMBRE": "14\" 1 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 472,
+        "NOMBRE": "AGG 12\" ESP",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 181,
+        "NOMBRE": "Pizza 12\"",
+        "DESCRIPCION": "Pizza 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1407,
+        "NOMBRE": "DUOLOCURA 10\"TR",
+        "DESCRIPCION": "DUOLOCURA 10\"TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 592,
+        "NOMBRE": "Alitas/Poppers Futbo",
+        "DESCRIPCION": "Alitas/Poppers Futbolero",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 527,
+        "NOMBRE": "Mega Familiar 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 538,
+        "NOMBRE": "Pizza 14\" Tradiciona",
+        "DESCRIPCION": "Pizza 14\" Tradiciona",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 740,
+        "NOMBRE": "2x1 Resuelve 5990",
+        "DESCRIPCION": "2x1 Resuelve 5990",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 434,
+        "NOMBRE": "AYCE",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1029,
+        "NOMBRE": "12/14/16/TH 2",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1000,
+        "NOMBRE": "Todos OLO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1017,
+        "NOMBRE": "P del Mes 14\"14TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 21,
+        "NOMBRE": "Solo Pizzas",
+        "DESCRIPCION": "Solo Pizzas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 582,
+        "NOMBRE": "Pizza d sabado",
+        "DESCRIPCION": "Pizza d sabado",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 744,
+        "NOMBRE": "Palitos Mega Box",
+        "DESCRIPCION": "Palitos Mega Box",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 123,
+        "NOMBRE": "Postre 6\"",
+        "DESCRIPCION": "Postre 6\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 271,
+        "NOMBRE": "Soda 600ml",
+        "DESCRIPCION": "Soda 600ml",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 713,
+        "NOMBRE": "PIZZAS RESUELVE 12",
+        "DESCRIPCION": "PIZZAS RESUELVE 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1202,
+        "NOMBRE": "Papadias DYN",
+        "DESCRIPCION": "Papadias desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 570,
+        "NOMBRE": "CB1 Esparza",
+        "DESCRIPCION": "CB1 Esparza",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 369,
+        "NOMBRE": "12\" Works",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 638,
+        "NOMBRE": "PapaFlash 16\" ExtraL",
+        "DESCRIPCION": "PapaFlash 16\" ExtraL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 385,
+        "NOMBRE": "Postre a 2000",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 571,
+        "NOMBRE": "pizza 12\" 3000",
+        "DESCRIPCION": "pizza 12\" 3000 Alajuelita-SanSebas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 567,
+        "NOMBRE": "doble 2x1 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 321,
+        "NOMBRE": "CR Pizza 8\" Clasica",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 509,
+        "NOMBRE": "14\" Super Pepperoni",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 460,
+        "NOMBRE": "Premium 16\"",
+        "DESCRIPCION": "Premium 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 456,
+        "NOMBRE": "Premium 12\"",
+        "DESCRIPCION": "Premium 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 12,
+        "NOMBRE": "Half Pizzas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 733,
+        "NOMBRE": "DuoLoc 10 CL+W",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1209,
+        "NOMBRE": "productos DYN",
+        "DESCRIPCION": "productos DYN",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 498,
+        "NOMBRE": "Mega 2x1",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 131,
+        "NOMBRE": "Beb 1lt",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 67,
+        "NOMBRE": "PIZZA PEPERONI",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 140,
+        "NOMBRE": "Promo Bebida",
+        "DESCRIPCION": "Articulos para promo bebida",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 139,
+        "NOMBRE": "Promo Bebidas",
+        "DESCRIPCION": "Promo Bebidas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 165,
+        "NOMBRE": "Promo la Critica",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 182,
+        "NOMBRE": "Pizza 14\"",
+        "DESCRIPCION": "Pizza 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 503,
+        "NOMBRE": "Masas de 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 266,
+        "NOMBRE": "14 14TH Signa y Spec",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 285,
+        "NOMBRE": "UE PizzaMes 12\"TH",
+        "DESCRIPCION": "UE PizzaMes 12\"TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 502,
+        "NOMBRE": "Masas de 8\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 636,
+        "NOMBRE": "Banque Futbolero 12\"",
+        "DESCRIPCION": "Banquete Futbolero 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 681,
+        "NOMBRE": "PIZZA TR 12 CL",
+        "DESCRIPCION": "PIZZA Tradicional 12 CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 93,
+        "NOMBRE": "Calzone 5.99",
+        "DESCRIPCION": "Calzone 2x1",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 557,
+        "NOMBRE": "Pizza 8\" BAC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 989,
+        "NOMBRE": "Game Station Pizzas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 84,
+        "NOMBRE": "Vaso Soda",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 85,
+        "NOMBRE": "Vaso Soda",
+        "DESCRIPCION": "Vaso Soda",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 390,
+        "NOMBRE": "14\" Hawaiiana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 585,
+        "NOMBRE": "Aumenta la Dosis",
+        "DESCRIPCION": "Acompaña 4pc o 1/2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 680,
+        "NOMBRE": "PIZZA TH 12 PR",
+        "DESCRIPCION": "PIZZA TH 12 PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 510,
+        "NOMBRE": "16\" Super Pepperoni",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 366,
+        "NOMBRE": "Acompañamien Clasico",
+        "DESCRIPCION": "Acompañamien Clasico",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 411,
+        "NOMBRE": "Sin Carne 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 723,
+        "NOMBRE": "Mega Dúo Res TR 12",
+        "DESCRIPCION": "Mega Dúo Res TR 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1011,
+        "NOMBRE": "AO 14\" Meat",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1408,
+        "NOMBRE": "12\"Gratis 10\"TR",
+        "DESCRIPCION": "12\"Gratis 10\"TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 209,
+        "NOMBRE": "Ganadores Concuso",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 513,
+        "NOMBRE": "Pizza 14\" Clasicas",
+        "DESCRIPCION": "Pizzas de masa tradicional",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 222,
+        "NOMBRE": "12.99 Borde de queso",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 478,
+        "NOMBRE": "Pizza 14\" Premium",
+        "DESCRIPCION": "La Pizza que te mereces",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 8,
+        "NOMBRE": "Bebidas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 367,
+        "NOMBRE": "Solo Queso 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 661,
+        "NOMBRE": "PIZZA 16\" CL",
+        "DESCRIPCION": "PIZZA 16\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 549,
+        "NOMBRE": "Meatless days",
+        "DESCRIPCION": "Meatless days",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 589,
+        "NOMBRE": "Mega 2x1 12\" CL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 666,
+        "NOMBRE": "PIZZA 14\"TH CL+PR",
+        "DESCRIPCION": "SOLO PIZZA 14\"TH CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 62,
+        "NOMBRE": "Garlic Parme Breasti",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 687,
+        "NOMBRE": "ChocoAvellanaPie",
+        "DESCRIPCION": "ChocoAvellanaPie",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 676,
+        "NOMBRE": "Pizza del mes ATC12\"",
+        "DESCRIPCION": "Pizza del mes ATC12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 610,
+        "NOMBRE": "12\"/TH ESP",
+        "DESCRIPCION": "12\"/TH ESP",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 382,
+        "NOMBRE": "Cafe 14oz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 392,
+        "NOMBRE": "2da Mil 12\"/14\"/16\"",
+        "DESCRIPCION": "Segunda pizza a mil",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1211,
+        "NOMBRE": "DYN",
+        "DESCRIPCION": "desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 157,
+        "NOMBRE": "Postre Sup Fam S",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 47,
+        "NOMBRE": "copa de vino sv",
+        "DESCRIPCION": "copa de vino sv",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1402,
+        "NOMBRE": "MEGA DUO 12\"",
+        "DESCRIPCION": "MEGA DUO 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 76,
+        "NOMBRE": "COMBO FAMILIAR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 227,
+        "NOMBRE": "Pizza 14\"14TH\"+Mitad",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 489,
+        "NOMBRE": "Capresa 14\"",
+        "DESCRIPCION": "16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 353,
+        "NOMBRE": "Pizza 8\" - CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 480,
+        "NOMBRE": "PapaFlash 12\" Clas",
+        "DESCRIPCION": "PapaFlash 12\" Clas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 65,
+        "NOMBRE": "BREADSTICKS PRESONAL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 25,
+        "NOMBRE": "garlic prom",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1409,
+        "NOMBRE": "2x1 RESUELVE",
+        "DESCRIPCION": "2x1 RESUELVE",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 645,
+        "NOMBRE": "PIZZA 14\" TODO CL+PR",
+        "DESCRIPCION": "PIZZA 14\" TODO CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 609,
+        "NOMBRE": "Palitos Ajo",
+        "DESCRIPCION": "Palitos Ajo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1404,
+        "NOMBRE": "SUPER3X2 12\"",
+        "DESCRIPCION": "SUPER3X2 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 484,
+        "NOMBRE": "PapaFlash 14\" Prem",
+        "DESCRIPCION": "PapaFlash 14\" Prem",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 587,
+        "NOMBRE": "2x1 Lunes 14\"",
+        "DESCRIPCION": "2x1 Lunes 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 624,
+        "NOMBRE": "Combo SOS",
+        "DESCRIPCION": "Combo Aldeas SOS",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 248,
+        "NOMBRE": "Papa Combo2",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 160,
+        "NOMBRE": "Combo Free Card Pizz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 72,
+        "NOMBRE": "Cinnapie",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 677,
+        "NOMBRE": "Pizza del mes TH14\"",
+        "DESCRIPCION": "Pizza del mes TH14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 752,
+        "NOMBRE": "Works 14\"TR",
+        "DESCRIPCION": "Works 14\"TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 202,
+        "NOMBRE": "Pizza 14\"14TH\" Simpl",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 126,
+        "NOMBRE": "Bebidas Salon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 394,
+        "NOMBRE": "3-2-1 Ing 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 487,
+        "NOMBRE": "PapaMania 14\"",
+        "DESCRIPCION": "PapaMania 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 352,
+        "NOMBRE": "Bebidas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 136,
+        "NOMBRE": "Mundial de  pizza16",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 176,
+        "NOMBRE": "Cupon B/K 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 444,
+        "NOMBRE": "16\" Hawaiian/Vegan",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 30,
+        "NOMBRE": "PIZZAS12 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 580,
+        "NOMBRE": "Pizza d jueves",
+        "DESCRIPCION": "Pizza d jueves",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 104,
+        "NOMBRE": "Pizza 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 355,
+        "NOMBRE": "CR Acompa CITY",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 475,
+        "NOMBRE": "Pizza 14\" Premium",
+        "DESCRIPCION": "Pizzas de masa tradicional",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 149,
+        "NOMBRE": "Bebidas Jarra y 2Lts",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 78,
+        "NOMBRE": "BROWNIE",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 703,
+        "NOMBRE": "TR 14\" TODAS",
+        "DESCRIPCION": "TR 14\"  CL/PR 2023",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1013,
+        "NOMBRE": "14\"14TH\"16 no CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 238,
+        "NOMBRE": "Pizzas Creada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 699,
+        "NOMBRE": "Cerveza Imperial all",
+        "DESCRIPCION": "Cerveza Imperial all",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 496,
+        "NOMBRE": "14\" Vege/Six",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 13,
+        "NOMBRE": "Cmb Pizza 8 Lindora",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 673,
+        "NOMBRE": "PIZZA TR14\" CL",
+        "DESCRIPCION": "SOLO PIZZA TR 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 138,
+        "NOMBRE": "Pastas",
+        "DESCRIPCION": "Pastas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 163,
+        "NOMBRE": "Bebidas Com Familiar",
+        "DESCRIPCION": "Bebidas 2lts y jarra de soda",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 718,
+        "NOMBRE": "Resuelve 12\" CL",
+        "DESCRIPCION": "Resuelve 12\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 727,
+        "NOMBRE": "Pizza - 12\" + ATC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 614,
+        "NOMBRE": "16\"/TH ESP",
+        "DESCRIPCION": "16\"/TH ESP",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 599,
+        "NOMBRE": "Chicken FEST",
+        "DESCRIPCION": "Chicken FEST",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 90,
+        "NOMBRE": "Ensaladas Combo Lunc",
+        "DESCRIPCION": "Ensaladas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 351,
+        "NOMBRE": "LateNite",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 24,
+        "NOMBRE": "2Lt",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 462,
+        "NOMBRE": "2x1 ToGo 8\"",
+        "DESCRIPCION": "Pizzas 2x1 To Go 8\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 719,
+        "NOMBRE": "Resuelve 12\" PR",
+        "DESCRIPCION": "Resuelve 12\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 36,
+        "NOMBRE": "CR Papas",
+        "DESCRIPCION": "CR Papas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 190,
+        "NOMBRE": "Pizza 16\"",
+        "DESCRIPCION": "Pizza 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 654,
+        "NOMBRE": "PIZZA 14 BQ CL",
+        "DESCRIPCION": "PIZZA 14 BQ CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 296,
+        "NOMBRE": "Cmb Bebida 1.5L",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 105,
+        "NOMBRE": "Pizza 13\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 461,
+        "NOMBRE": "Classic 16\"",
+        "DESCRIPCION": "Classic 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 97,
+        "NOMBRE": "Cupon B/K 12\"14\" 16¨",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 604,
+        "NOMBRE": "Uber MegaFamiliar",
+        "DESCRIPCION": "Uber MegaFamiliar",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 359,
+        "NOMBRE": "Solo Queso 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 552,
+        "NOMBRE": "Vegetarianas 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 399,
+        "NOMBRE": "Sin Carne 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 106,
+        "NOMBRE": "Pizzan SQPN",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 643,
+        "NOMBRE": "14\"14TH\" PapaFlash",
+        "DESCRIPCION": "14\"14TH\" PapaFlash TODO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 284,
+        "NOMBRE": "14 14TH Pepper",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 203,
+        "NOMBRE": "Pizza 16\" Simple",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 141,
+        "NOMBRE": "Poppers/Alitas",
+        "DESCRIPCION": "Poppers/Alitas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 435,
+        "NOMBRE": "14\" Philly",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 174,
+        "NOMBRE": "Bebidas CuponA 600",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 119,
+        "NOMBRE": "Pizza 8\" CL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 16,
+        "NOMBRE": "Articulos Expo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 421,
+        "NOMBRE": "Veganas 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 128,
+        "NOMBRE": "Pizza 14 y 14TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 401,
+        "NOMBRE": "Papa Special 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1016,
+        "NOMBRE": "1414TH16 no CYO CHES",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 217,
+        "NOMBRE": "14\" 14\" TH Creada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 605,
+        "NOMBRE": "Acomp.Basicos",
+        "DESCRIPCION": "Acomp.Basicos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 581,
+        "NOMBRE": "Pizza d viernes",
+        "DESCRIPCION": "Pizza d viernes",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 48,
+        "NOMBRE": "entrada sv",
+        "DESCRIPCION": "entrada sv",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 42,
+        "NOMBRE": "Postres Oferta Simpl",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 395,
+        "NOMBRE": "2-1 Ing 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 228,
+        "NOMBRE": "Todas las Pizzas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 69,
+        "NOMBRE": "Pizza 12\"14\" 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 632,
+        "NOMBRE": "FT 25% 14\" ESP",
+        "DESCRIPCION": "FT 25% 14\" ESP",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 548,
+        "NOMBRE": "Pizza 12'' DAY",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 551,
+        "NOMBRE": "CR 12\" Vegetariana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 183,
+        "NOMBRE": "Pizza 14\" TH",
+        "DESCRIPCION": "Pizza 14\" TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1406,
+        "NOMBRE": "MEGABANQUETE 14\"",
+        "DESCRIPCION": "MEGABANQUETE 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 61,
+        "NOMBRE": "LTO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 172,
+        "NOMBRE": "Pizza 14 Cupon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 199,
+        "NOMBRE": "Solo queso",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 314,
+        "NOMBRE": "Bebidas 2L/1.5L",
+        "DESCRIPCION": "Bebidas 2L/1.5L",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 252,
+        "NOMBRE": "Express",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 761,
+        "NOMBRE": "Apertura SR-1503",
+        "DESCRIPCION": "Apertura SR-1503",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 73,
+        "NOMBRE": "CR CheeseStick IND",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 501,
+        "NOMBRE": "Masas de 6\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 282,
+        "NOMBRE": "Garlic Knots",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 430,
+        "NOMBRE": "Dto. Mantenimiento",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 657,
+        "NOMBRE": "PIZZA 12 CL TODAS",
+        "DESCRIPCION": "PIZZA 12 CL Todas las masas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 690,
+        "NOMBRE": "ROLLS 8u",
+        "DESCRIPCION": "ROLLS 8unidades",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 742,
+        "NOMBRE": "Bebidas Mega Box",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 764,
+        "NOMBRE": "Descuento 2.5Lts",
+        "DESCRIPCION": "Descuento 2.5Lts",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 19,
+        "NOMBRE": "Acompañamientos",
+        "DESCRIPCION": "Acompañamientos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 162,
+        "NOMBRE": "Combo Free Card Sala",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 432,
+        "NOMBRE": "Pizza - 6\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 404,
+        "NOMBRE": "Doble Sabor 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 725,
+        "NOMBRE": "Pizzas 12 ATC CL",
+        "DESCRIPCION": "Pizzas 12 ATC CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 219,
+        "NOMBRE": "14\" Creada NO TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 113,
+        "NOMBRE": "Pizza 12\"Itopping",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 225,
+        "NOMBRE": "Pepe+ham+poppers",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 775,
+        "NOMBRE": "TikTok 321+",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 743,
+        "NOMBRE": "postres Mega Box",
+        "DESCRIPCION": "postres Mega Box",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 313,
+        "NOMBRE": "CR Cinamon Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 17,
+        "NOMBRE": "Desc Jubilado",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 506,
+        "NOMBRE": "AYCE 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 702,
+        "NOMBRE": "MegCookie/Brownie",
+        "DESCRIPCION": "MegCookie/Brownie",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 277,
+        "NOMBRE": "12\" ST Jun TW",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 302,
+        "NOMBRE": "Super Pepperoni 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 596,
+        "NOMBRE": "UBER pass 12\"",
+        "DESCRIPCION": "UBER pass 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1003,
+        "NOMBRE": "AO All",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 274,
+        "NOMBRE": "12\" Vegetariana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 495,
+        "NOMBRE": "14\" Works/Pepp",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 301,
+        "NOMBRE": "CR Works Familiar",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 96,
+        "NOMBRE": "Cupon B/K12¨",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 303,
+        "NOMBRE": "CR Palitos de Ajo 4u",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 692,
+        "NOMBRE": "Pizzas Coliflor",
+        "DESCRIPCION": "Pizzas Coliflor",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 425,
+        "NOMBRE": "Pasta Alfredo",
+        "DESCRIPCION": "Pasta Alfredo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 494,
+        "NOMBRE": "Cervezas",
+        "DESCRIPCION": "Cervezas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 410,
+        "NOMBRE": "14\"SC Super Pepperon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 56,
+        "NOMBRE": "pastas-ensaladas",
+        "DESCRIPCION": "pastas-ensaladas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 490,
+        "NOMBRE": "Capresa 16\"",
+        "DESCRIPCION": "16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 276,
+        "NOMBRE": "14 ATC Clasicas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 492,
+        "NOMBRE": "Classic Pepp 8\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 721,
+        "NOMBRE": "Mega Dúo Res ATC 14",
+        "DESCRIPCION": "Mega Dúo Res ATC 14",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1001,
+        "NOMBRE": "Dulce de Leche",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 543,
+        "NOMBRE": "12\" Boom Jamon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 505,
+        "NOMBRE": "Masas de 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 318,
+        "NOMBRE": "CR Acompañamientos",
+        "DESCRIPCION": "CR Acompañamientos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 517,
+        "NOMBRE": "16\" Vegetariana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 445,
+        "NOMBRE": "12\" Hawaiian/Vegan",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 534,
+        "NOMBRE": "CORP 15%",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 49,
+        "NOMBRE": "pizza 14\" heart",
+        "DESCRIPCION": "piiza 14\" heart",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 375,
+        "NOMBRE": "Acomp. Premium",
+        "DESCRIPCION": "Acomp. Premium",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 695,
+        "NOMBRE": "PIZZA - 10\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 4,
+        "NOMBRE": "Calzone",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 573,
+        "NOMBRE": "PEYA 14\" CL",
+        "DESCRIPCION": "40% off PEYA 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 562,
+        "NOMBRE": "Pizza 8\" almuerzo",
+        "DESCRIPCION": "Pizza 8\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1200,
+        "NOMBRE": "pizzas DYN 8\"",
+        "DESCRIPCION": "pizzas desayuno 8\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 598,
+        "NOMBRE": "Acomp 4pc Rolls",
+        "DESCRIPCION": "Acomp 4pc Rolls",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 633,
+        "NOMBRE": "FT -25% 12\"PR",
+        "DESCRIPCION": "FT -25% 12\"PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 693,
+        "NOMBRE": "PIZZA TH 14\"CL",
+        "DESCRIPCION": "PIZZA TH 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 376,
+        "NOMBRE": "Postres Clasicos",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 195,
+        "NOMBRE": "Pizza 8\" Comb L+Crea",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 362,
+        "NOMBRE": "12\" Six Cheese",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 152,
+        "NOMBRE": "Pizza 1414TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 600,
+        "NOMBRE": "CMB Locura 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 541,
+        "NOMBRE": "Queso Mania 14\" SC",
+        "DESCRIPCION": "Queso Mania 14\" SC",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 298,
+        "NOMBRE": "Pizza 16\"TH",
+        "DESCRIPCION": "Pizza 16\"TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 629,
+        "NOMBRE": "FT -25% 12\" CL",
+        "DESCRIPCION": "FT -25% 12\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 206,
+        "NOMBRE": "Solo Johns Fav 14",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 259,
+        "NOMBRE": "P8''+CYO+CALZONE",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 622,
+        "NOMBRE": "A01-CB BCR/CAT",
+        "DESCRIPCION": "A01-CB BCR/CAT",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 95,
+        "NOMBRE": "Pizza - 12\"/14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1023,
+        "NOMBRE": "14\" Hallowen",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 433,
+        "NOMBRE": "Pizza 12\" 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 311,
+        "NOMBRE": "Pizza -  8\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 750,
+        "NOMBRE": "Promo Pride Bebida",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 623,
+        "NOMBRE": "Donacion SOS",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 387,
+        "NOMBRE": "Borde Crujiente 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 142,
+        "NOMBRE": "Popper personales",
+        "DESCRIPCION": "Chicken Popper",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 379,
+        "NOMBRE": "Acomp. Postr Premium",
+        "DESCRIPCION": "Acomp. Postr Premium",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 64,
+        "NOMBRE": "Appel Twist",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 400,
+        "NOMBRE": "Sin Carne 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 204,
+        "NOMBRE": "ComboKids1",
+        "DESCRIPCION": "ComboKids1",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 532,
+        "NOMBRE": "Mega 2x1 14\" CL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 504,
+        "NOMBRE": "Masas de 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 499,
+        "NOMBRE": "12 12TH Combo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 474,
+        "NOMBRE": "Salsa de Ajo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 137,
+        "NOMBRE": "Promo Coca-Cola 2LT",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 256,
+        "NOMBRE": "MONSTER KNOTS",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 372,
+        "NOMBRE": "12\" Spinach Alfredo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 112,
+        "NOMBRE": "Pizza 14\"14TH\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 273,
+        "NOMBRE": "12\" ST Jun JF",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 306,
+        "NOMBRE": "CR Pizza Mediana Tod",
+        "DESCRIPCION": "CR Pizza Mediana Tod",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 730,
+        "NOMBRE": "Dúo Locura 10\"",
+        "DESCRIPCION": "Dúo Locura 10\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 51,
+        "NOMBRE": "ComboKids",
+        "DESCRIPCION": "ComboKids",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 471,
+        "NOMBRE": "50 off Base 16\"",
+        "DESCRIPCION": "50 off Base 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 398,
+        "NOMBRE": "BQ Clas Pep$Chee 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 737,
+        "NOMBRE": "Pizza del Mes Philly",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 741,
+        "NOMBRE": "Mega Box",
+        "DESCRIPCION": "Mega Box",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 114,
+        "NOMBRE": "14\" Ilimitada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 732,
+        "NOMBRE": "super trio ATC 14",
+        "DESCRIPCION": "super trio ATC 14",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 356,
+        "NOMBRE": "Pizza 8\" - Lindora",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 80,
+        "NOMBRE": "Dcto Black Friday",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 406,
+        "NOMBRE": "14\" Pepp&Cheess",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 358,
+        "NOMBRE": "Pizza 14\" - CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 706,
+        "NOMBRE": "PIZZA - 6\"",
+        "DESCRIPCION": "PIZZA - 6\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 198,
+        "NOMBRE": "MONSTER+CAMISA PROMO",
+        "DESCRIPCION": "MONSTER+CAMISA PROMO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1021,
+        "NOMBRE": "Modificadores",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1206,
+        "NOMBRE": "Acompañamiento DYN G",
+        "DESCRIPCION": "Acompañamientos desayuno grandes",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 518,
+        "NOMBRE": "BAC PapaFlash",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 631,
+        "NOMBRE": "FT 25% 12\" ESP",
+        "DESCRIPCION": "FT 25% 12\" ESP",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 288,
+        "NOMBRE": "12\" SD M Jul JF",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 232,
+        "NOMBRE": "Wings 8pc+Chicken9pz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 774,
+        "NOMBRE": "TikTok 231-320",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 216,
+        "NOMBRE": "Semana Santa 2017",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 184,
+        "NOMBRE": "Pizza 16\"",
+        "DESCRIPCION": "Pizza 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 579,
+        "NOMBRE": "Pizza d miercoles",
+        "DESCRIPCION": "Pizza d miercoles",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 35,
+        "NOMBRE": "Calzone",
+        "DESCRIPCION": "Calzone",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 167,
+        "NOMBRE": "Bebidas Promo",
+        "DESCRIPCION": "Bebidas Promo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 246,
+        "NOMBRE": "14\"14TH\"+Mitad+CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 325,
+        "NOMBRE": "CR Pizza 8\" Individu",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 156,
+        "NOMBRE": "Entrada Sup Fam S",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 615,
+        "NOMBRE": "16\"/TH PR",
+        "DESCRIPCION": "16\"/TH PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 365,
+        "NOMBRE": "Pizza - 12\" Mitades",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 531,
+        "NOMBRE": "Mega 2x1 14\" PR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 689,
+        "NOMBRE": "Duo ATC 2x1 12\" CL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 427,
+        "NOMBRE": "14\" JamonHongos",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 189,
+        "NOMBRE": "Pizza 14\" TH",
+        "DESCRIPCION": "Pizza 14\" TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 354,
+        "NOMBRE": "Bebidas (16oz)",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 143,
+        "NOMBRE": "Popper familiar",
+        "DESCRIPCION": "Chicken Popper",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 448,
+        "NOMBRE": "Work/PCapresa/Beyond",
+        "DESCRIPCION": "12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 94,
+        "NOMBRE": "Calzone 6.99",
+        "DESCRIPCION": "Calzone 2x1",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 215,
+        "NOMBRE": "14\" TH 1 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 760,
+        "NOMBRE": "Coca Cola 355ml",
+        "DESCRIPCION": "Coca Cola 355ml",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 91,
+        "NOMBRE": "Botella de Agua",
+        "DESCRIPCION": "Botella de Agua",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 384,
+        "NOMBRE": "12\" Clasi Pepp/JamHo",
+        "DESCRIPCION": "12\" Classic Pepperony y Jamon y Hongos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1410,
+        "NOMBRE": "SUPERTRIO 14\"",
+        "DESCRIPCION": "SUPERTRIO 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 449,
+        "NOMBRE": "Work/PCapresa/Beyond",
+        "DESCRIPCION": "14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 575,
+        "NOMBRE": "Pizza del mes TR12\"",
+        "DESCRIPCION": "Pizza del mes TR12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 637,
+        "NOMBRE": "NiñosGratisDesayuno",
+        "DESCRIPCION": "Niños comen Gratis desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1026,
+        "NOMBRE": "1414TH16 no CYO CHES",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 117,
+        "NOMBRE": "Pizza 16\" y Soda",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 443,
+        "NOMBRE": "Pizza Papadia -  8\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 57,
+        "NOMBRE": "14+bebida",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 185,
+        "NOMBRE": "Pizza 6\"",
+        "DESCRIPCION": "Pizza 6\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 602,
+        "NOMBRE": "PEYA 50%Postres",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 500,
+        "NOMBRE": "Duplica 14\" x 1000",
+        "DESCRIPCION": "Duplica 14\" x 1000",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 278,
+        "NOMBRE": "12\" SD M Jun SP",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1201,
+        "NOMBRE": "Bebidas DYN 1",
+        "DESCRIPCION": "Bebidas desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 226,
+        "NOMBRE": "Entrada + 1.99",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 101,
+        "NOMBRE": "Pizza 8\" Comb Lunc",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 319,
+        "NOMBRE": "CR Pizza 16\" Todo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 50,
+        "NOMBRE": "MegaChocolate",
+        "DESCRIPCION": "MegaChocolate",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 762,
+        "NOMBRE": "PIZZATON 12\" TR",
+        "DESCRIPCION": "PIZZATON 12\" TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 694,
+        "NOMBRE": "PIZZA TR 14\"CL",
+        "DESCRIPCION": "PIZZA TR 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 327,
+        "NOMBRE": "CR Combo Familiar",
+        "DESCRIPCION": "CR Combo Familiar",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 111,
+        "NOMBRE": "14\" 14\" TH y 16\"",
+        "DESCRIPCION": "Pizzas 14\" 14\" TH y 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 412,
+        "NOMBRE": "Papa Special 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 749,
+        "NOMBRE": "Promo Pride 6\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 178,
+        "NOMBRE": "Bebidas Calzone",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 655,
+        "NOMBRE": "PIZZA 14 CL SC",
+        "DESCRIPCION": "PIZZA 14 CL SC",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 205,
+        "NOMBRE": "Solo Alitas",
+        "DESCRIPCION": "Solo Alitas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 773,
+        "NOMBRE": "TikTok Cookie",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 147,
+        "NOMBRE": "Pizza 8\" Viernes",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 769,
+        "NOMBRE": "50% OFF CYO",
+        "DESCRIPCION": "50% OFF CYO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 155,
+        "NOMBRE": "Pizza 16\" Especialid",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 709,
+        "NOMBRE": "SHAQ-A-RONI",
+        "DESCRIPCION": "SHAQ-A-RONI",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 83,
+        "NOMBRE": "Helado vainilla",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 644,
+        "NOMBRE": "14\"/12\" PapaFlash",
+        "DESCRIPCION": "14\"/12\" PapaFlash TODO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 230,
+        "NOMBRE": "Bebidas 1 Lt",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 705,
+        "NOMBRE": "PIZZATON 12\"TR-CL",
+        "DESCRIPCION": "PIZZATON 12\"TR-CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 754,
+        "NOMBRE": "3x1 Pizza 12\" ATC",
+        "DESCRIPCION": "3x1 Pizza 12\" ATC",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 996,
+        "NOMBRE": "NO Ingredientes",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 536,
+        "NOMBRE": "16\" Works",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 441,
+        "NOMBRE": "16\" Hawaiiana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 52,
+        "NOMBRE": "Pizza Especial",
+        "DESCRIPCION": "promocion especial",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1301,
+        "NOMBRE": "Cinnapie 6\" y CinnaR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 683,
+        "NOMBRE": "PIZZA ATC 12 CL",
+        "DESCRIPCION": "PIZZA ATC 12 CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 2,
+        "NOMBRE": "Salad",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 188,
+        "NOMBRE": "Pizza 14\"",
+        "DESCRIPCION": "Pizza 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 342,
+        "NOMBRE": "Cafe 12oz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 697,
+        "NOMBRE": "PIZZA PR 10\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 465,
+        "NOMBRE": "50 off Premium 16\"",
+        "DESCRIPCION": "50 off Premium 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 331,
+        "NOMBRE": "CR Peppe/Jamon Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 286,
+        "NOMBRE": "12\" Hawaiiana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1205,
+        "NOMBRE": "Acompañamiento 1/2",
+        "DESCRIPCION": "Acompañamientos mitades",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 515,
+        "NOMBRE": "12 12TH Combo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 102,
+        "NOMBRE": "Pizza 9\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1025,
+        "NOMBRE": "Industrial",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 170,
+        "NOMBRE": "Para Llevar Promo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 634,
+        "NOMBRE": "FT -25% 14\"PR",
+        "DESCRIPCION": "FT -25% 14\"PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 121,
+        "NOMBRE": "Ult Pepperoni 14",
+        "DESCRIPCION": "Ult Pepperoni 14",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 262,
+        "NOMBRE": "12\" Specialty",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 241,
+        "NOMBRE": "Pizza 12\" Creada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 200,
+        "NOMBRE": "comb fam Sign 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 416,
+        "NOMBRE": "FutbolMania 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 164,
+        "NOMBRE": "Pizza Chicken Fest",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 511,
+        "NOMBRE": "8 8TH Super Pepper",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 619,
+        "NOMBRE": "NiñosComenGratis",
+        "DESCRIPCION": "Niños comen Gratis",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 236,
+        "NOMBRE": "16\" +Mitades",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 290,
+        "NOMBRE": "14\" SD M Jul JF",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 603,
+        "NOMBRE": "Pizzas 8\"12\"14\"16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 329,
+        "NOMBRE": "Bebidas 1.5 Ltrs.",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 684,
+        "NOMBRE": "PIZZA ATC 12 PR",
+        "DESCRIPCION": "PIZZA ATC 12  PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 477,
+        "NOMBRE": "Pizza que te Mereces",
+        "DESCRIPCION": "14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 77,
+        "NOMBRE": "PIZZAS14 TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 577,
+        "NOMBRE": "Pizza d lunes",
+        "DESCRIPCION": "Pizza d lunes",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 672,
+        "NOMBRE": "PIZZA TH 14  PR",
+        "DESCRIPCION": "SOLO PIZZA TH 14\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 688,
+        "NOMBRE": "Fanta 600ml",
+        "DESCRIPCION": "Fanta 600ml",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 348,
+        "NOMBRE": "Pizza - 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 250,
+        "NOMBRE": "Pan Pizza Specialty",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 337,
+        "NOMBRE": "CR Pizza Median 4950",
+        "DESCRIPCION": "CR Pizza Median 4950",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 612,
+        "NOMBRE": "14\"/TH ESP",
+        "DESCRIPCION": "14\"/TH ESP",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 415,
+        "NOMBRE": "Solo Queso 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 481,
+        "NOMBRE": "PapaFlash 14\" Clas",
+        "DESCRIPCION": "PapaFlash 14\" Clas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 187,
+        "NOMBRE": "Pizza 12\"",
+        "DESCRIPCION": "Pizza 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 428,
+        "NOMBRE": "CR 12\" Classic",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 572,
+        "NOMBRE": "PEYA 14\" PR",
+        "DESCRIPCION": "40%off PEYA 14\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 133,
+        "NOMBRE": "16\" 1 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 735,
+        "NOMBRE": "bebidas 355ml",
+        "DESCRIPCION": "bebidas 355ml",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1303,
+        "NOMBRE": "MegaCookie4076",
+        "DESCRIPCION": "MegaCookie",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 485,
+        "NOMBRE": "PapaFlash 16\" Prem",
+        "DESCRIPCION": "PapaFlash 16\" Prem",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 665,
+        "NOMBRE": "PIZZA 14\"ATC CL+PR",
+        "DESCRIPCION": "PIZZA 14\" ATC CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 670,
+        "NOMBRE": "PIZZA ATC14\"PR",
+        "DESCRIPCION": "PIZZA ATC 14\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 728,
+        "NOMBRE": "Mega Dúo Res 12",
+        "DESCRIPCION": "Mega Dúo Res 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 124,
+        "NOMBRE": "Ult Pepperoni 16",
+        "DESCRIPCION": "Ult Pepperoni 16",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 563,
+        "NOMBRE": "Acomp. almuerzo",
+        "DESCRIPCION": "Acomp. Clasicos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1203,
+        "NOMBRE": "Wraps DYN",
+        "DESCRIPCION": "Wraps desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1050,
+        "NOMBRE": "OLO Football",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 7,
+        "NOMBRE": "Empaques",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 193,
+        "NOMBRE": "Comb L Bebidas Espec",
+        "DESCRIPCION": "Comb L Bebidas Espec",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 453,
+        "NOMBRE": "CR Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 343,
+        "NOMBRE": "CR Combo2",
+        "DESCRIPCION": "CR Combo2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 611,
+        "NOMBRE": "12\"/TH PR",
+        "DESCRIPCION": "12\"/TH PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 696,
+        "NOMBRE": "PIZZA CL 10\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 127,
+        "NOMBRE": "Bebidas Delivery",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 450,
+        "NOMBRE": "Endzone",
+        "DESCRIPCION": "Endzone",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 245,
+        "NOMBRE": "Pan Pizza CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 455,
+        "NOMBRE": "PapaMania 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 559,
+        "NOMBRE": "LateNite 14\" PR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 27,
+        "NOMBRE": "Pizza 12\"14\"14TH\"16",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 20,
+        "NOMBRE": "Cmb Vaso Refresco",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 317,
+        "NOMBRE": "Postres Clas&Prem",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 260,
+        "NOMBRE": "Botella de Agua",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 280,
+        "NOMBRE": "Pizza 8\" CYO 2 ING",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1015,
+        "NOMBRE": "12 CSPP14 14TH 16",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 364,
+        "NOMBRE": "Agregador Clasico",
+        "DESCRIPCION": "Agregador Clasico",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 431,
+        "NOMBRE": "Pizza 14\" 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 339,
+        "NOMBRE": "CR P. Boom+PP 14",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 593,
+        "NOMBRE": "Acompa Futbolero",
+        "DESCRIPCION": "Acompa Futbolero",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1101,
+        "NOMBRE": "Pzz 14\"14TH\" NO MITA",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 88,
+        "NOMBRE": "Usa Meats 14",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 468,
+        "NOMBRE": "50 off Classic 16\"",
+        "DESCRIPCION": "50 off Classic 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1105,
+        "NOMBRE": "Pizza 16\" NO MITAD",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 383,
+        "NOMBRE": "Garlic Parmesan",
+        "DESCRIPCION": "Breadstick y Garlic Knots",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 765,
+        "NOMBRE": "Descuento 1.5Lts",
+        "DESCRIPCION": "Descuento 1.5Lts",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 640,
+        "NOMBRE": "Pizza 14\" FoodCourt",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 153,
+        "NOMBRE": "Pizza 1414TH Signa",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 307,
+        "NOMBRE": "CR Pizza Grande Tod",
+        "DESCRIPCION": "CR Pizza Grande Tod",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 169,
+        "NOMBRE": "Pizza y Soda Promo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 635,
+        "NOMBRE": "14\" Pulled Pork",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 242,
+        "NOMBRE": "Alitas 8Pcs SOLO",
+        "DESCRIPCION": "Alitas 8Pcs",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 520,
+        "NOMBRE": "Premium 3x1",
+        "DESCRIPCION": "Premium 3x1",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1401,
+        "NOMBRE": "QUESO MANIA",
+        "DESCRIPCION": "QUESO MANIA",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 658,
+        "NOMBRE": "PIZZA 12 PR TODAS",
+        "DESCRIPCION": "PIZZA 12 PR Todas las masas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 368,
+        "NOMBRE": "14\" Works",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 345,
+        "NOMBRE": "CR Slices Pizza",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 66,
+        "NOMBRE": "BBQ WINGS",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 360,
+        "NOMBRE": "12\" Margarita",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 291,
+        "NOMBRE": "14 SD G Jul SPIN AL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 533,
+        "NOMBRE": "CR Bebida 600ml/16oz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 516,
+        "NOMBRE": "14 14TH Combo Famili",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 540,
+        "NOMBRE": "Queso Mania 14\"BQ",
+        "DESCRIPCION": "Queso Mania 14\"BQ",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 561,
+        "NOMBRE": "Pizza 16\" Lunes XL",
+        "DESCRIPCION": "Pizza 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 488,
+        "NOMBRE": "Capresa 12\"",
+        "DESCRIPCION": "16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 28,
+        "NOMBRE": "CR Cinnapie",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 224,
+        "NOMBRE": "Pizza 16\" + Creada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 553,
+        "NOMBRE": "Margarita capres12\"",
+        "DESCRIPCION": "25% Margarita capressa 02-05-22",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1019,
+        "NOMBRE": "Todos -Bebidas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 999,
+        "NOMBRE": "todos",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1411,
+        "NOMBRE": "ITEM-Promocion",
+        "DESCRIPCION": "ITEM-Promocion",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1,
+        "NOMBRE": "Starters",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 146,
+        "NOMBRE": "Pizza 8\" Jueves",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 544,
+        "NOMBRE": "14\" Boom Jamon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 269,
+        "NOMBRE": "Acompan Fam1yFam2",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 159,
+        "NOMBRE": "Pizza 16\" Combo Fam",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 26,
+        "NOMBRE": "breadsticks",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 407,
+        "NOMBRE": "AGG Dia de Padre 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 530,
+        "NOMBRE": "Mega 2x1 14\" TR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 529,
+        "NOMBRE": "Familiar16\" Empresas",
+        "DESCRIPCION": "Familiar16\" Empresas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 243,
+        "NOMBRE": "Bebidas 1 Ltr",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 525,
+        "NOMBRE": "Postres BigCombo14",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 439,
+        "NOMBRE": "Chocolate Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 429,
+        "NOMBRE": "Garlic Knots Palitos",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 71,
+        "NOMBRE": "16\" Specialidad",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 753,
+        "NOMBRE": "PIZZAS - 12\"SC",
+        "DESCRIPCION": "PIZZAS - 12\"SC",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 560,
+        "NOMBRE": "Titular del mes 14\"",
+        "DESCRIPCION": "Titulares del mes",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 698,
+        "NOMBRE": "PIZZA 12 TR CL+PR",
+        "DESCRIPCION": "PIZZA 12 TR CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 424,
+        "NOMBRE": "Lasaña de Carne",
+        "DESCRIPCION": "Lasaña de Carne",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1204,
+        "NOMBRE": "Waffles DYN",
+        "DESCRIPCION": "Waffles desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 218,
+        "NOMBRE": "Peppero y ham Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 59,
+        "NOMBRE": "Poppers 9Pza",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 312,
+        "NOMBRE": "CR Bebida 600ml",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 211,
+        "NOMBRE": "Side Comb Fam 2017",
+        "DESCRIPCION": "Side Comb Fam 2017",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 691,
+        "NOMBRE": "Pizza 8\" Pep Jamon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 566,
+        "NOMBRE": "Uber 12\" ESP",
+        "DESCRIPCION": "especialidades Uber 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 569,
+        "NOMBRE": "CB 2 Espar-Quepos",
+        "DESCRIPCION": "CB2 Esparza Quepos",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 334,
+        "NOMBRE": "Work/PCapresa/Beyond",
+        "DESCRIPCION": "16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 717,
+        "NOMBRE": "Resuelve 14\" TR",
+        "DESCRIPCION": "Resuelve 14\" TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 6,
+        "NOMBRE": "Pastas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 292,
+        "NOMBRE": "Pizza 6\" TH",
+        "DESCRIPCION": "Pizza 6\" TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 154,
+        "NOMBRE": "Pizza 12\" a 16\" Pizz",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 234,
+        "NOMBRE": "Wings+ Chicken+1tr",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 180,
+        "NOMBRE": "Pizza 8\"",
+        "DESCRIPCION": "Pizza 8\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 770,
+        "NOMBRE": "50% OFF XL",
+        "DESCRIPCION": "50% OFF XL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 482,
+        "NOMBRE": "PapaFlash 16\" Clas",
+        "DESCRIPCION": "PapaFlash 16\" Clas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 326,
+        "NOMBRE": "Acompañamiento Ind 2",
+        "DESCRIPCION": "Acompañamiento Ind 2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 239,
+        "NOMBRE": "Pan Pizza 12\"",
+        "DESCRIPCION": "Pan Pizza 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 707,
+        "NOMBRE": "Acomp 4pc/6\"",
+        "DESCRIPCION": "Acomp 4pc/6\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 233,
+        "NOMBRE": "CheePotatoPeppe+1tr",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 309,
+        "NOMBRE": "Papa's Favorite 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 270,
+        "NOMBRE": "Acompan Fam3yFam4",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 130,
+        "NOMBRE": "12\" 1 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 100,
+        "NOMBRE": "Pizza 6\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 70,
+        "NOMBRE": "2Lts + Cheese Stick",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 378,
+        "NOMBRE": "Acomp. Post. Clasico",
+        "DESCRIPCION": "Acomp. Post. Clasico",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 347,
+        "NOMBRE": "Postre - Cinnapie",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 148,
+        "NOMBRE": "Pizza 1414TH16 Signa",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 305,
+        "NOMBRE": "CR Pizza 12\" 12\"TH M",
+        "DESCRIPCION": "CR Pizza 12\" 12\"TH M",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 547,
+        "NOMBRE": "CR Pizza 8\" Especili",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 350,
+        "NOMBRE": "Pizza 12\" - CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 438,
+        "NOMBRE": "Papadias TODAS",
+        "DESCRIPCION": "Papadias TODAS",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 704,
+        "NOMBRE": "PIZZATON 14\"TR-CL",
+        "DESCRIPCION": "PIZZATON 14\"TR-CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 315,
+        "NOMBRE": "CR Pizza TODO",
+        "DESCRIPCION": "CR Pizza TODO",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 675,
+        "NOMBRE": "Pizza del mes TH12\"",
+        "DESCRIPCION": "Pizza del mes TH12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 37,
+        "NOMBRE": "Ensaladas",
+        "DESCRIPCION": "Ensaladas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 755,
+        "NOMBRE": "14 ATC Clasicas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1002,
+        "NOMBRE": "Wings 8",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 22,
+        "NOMBRE": "Cubetazo Panama",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 409,
+        "NOMBRE": "Pizza - 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 576,
+        "NOMBRE": "Pizza del mes 16\"",
+        "DESCRIPCION": "Pizza del mes 16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 588,
+        "NOMBRE": "Mega 2x1 12\" PR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 82,
+        "NOMBRE": "Papa chef salad",
+        "DESCRIPCION": "pastas-ensaladas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1010,
+        "NOMBRE": "AO 1Top Pe",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 668,
+        "NOMBRE": "PIZZA 12 TH CL+PR",
+        "DESCRIPCION": "PIZZA 12 TH CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1400,
+        "NOMBRE": "BOX CAMPEON",
+        "DESCRIPCION": "BOX CAMPEON",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1207,
+        "NOMBRE": "Pizza 12 3000",
+        "DESCRIPCION": "Pizza 12 3000",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 426,
+        "NOMBRE": "12\" JamonHongos",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 214,
+        "NOMBRE": "14\" 1 ing NO TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 363,
+        "NOMBRE": "14\" Six Cheese",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 521,
+        "NOMBRE": "Acomp BigCombo",
+        "DESCRIPCION": "Acomp BigCombo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 751,
+        "NOMBRE": "CheeseStick Gratis",
+        "DESCRIPCION": "CheeseStick Gratis",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 608,
+        "NOMBRE": "Vegan Fest 14",
+        "DESCRIPCION": "Vegan Fest 14",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 207,
+        "NOMBRE": "Solo Johns Fav 16",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 734,
+        "NOMBRE": "AGG DuoLoc3490",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 386,
+        "NOMBRE": "CR 12\" Classic Peppe",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 473,
+        "NOMBRE": "AGG 14\" ESP",
+        "DESCRIPCION": "AGG 14\" ESP",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 179,
+        "NOMBRE": "Pizza 6\"",
+        "DESCRIPCION": "Pizza 6\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 46,
+        "NOMBRE": "cinnapie kids",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 535,
+        "NOMBRE": "CR Pizza Grande Vamp",
+        "DESCRIPCION": "CR Pizza Grande Vamp",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 757,
+        "NOMBRE": "Viernes de Pizza 14T",
+        "DESCRIPCION": "Viernes de Pizza 14TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 466,
+        "NOMBRE": "AGG 14\" PR",
+        "DESCRIPCION": "AGG 14\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 720,
+        "NOMBRE": "Resuelve 12\" CL/PR",
+        "DESCRIPCION": "Resuelve 12\" CL/PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 336,
+        "NOMBRE": "CR Bebidas 2.5ltrs",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 447,
+        "NOMBRE": "Classic 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 201,
+        "NOMBRE": "Pizza 1414TH Special",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 493,
+        "NOMBRE": "PapaFlash 14\" Clasi",
+        "DESCRIPCION": "PapaFlash 14\" Clasi",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 771,
+        "NOMBRE": "TikTok",
+        "DESCRIPCION": "TikTok",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 417,
+        "NOMBRE": "Pizza 16\" TODAS",
+        "DESCRIPCION": "Pizza 16\" TODAS",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 247,
+        "NOMBRE": "Pan Pizza Todas",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 257,
+        "NOMBRE": "Pepe+ham",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 574,
+        "NOMBRE": "Pizza del mes TR14\"",
+        "DESCRIPCION": "Pizza del mes TR14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 669,
+        "NOMBRE": "PIZZA ATC 14\"CL",
+        "DESCRIPCION": "PIZZA ATC 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 63,
+        "NOMBRE": "rolls Pe",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 766,
+        "NOMBRE": "Pizza+Bebi+Entr+Post",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 405,
+        "NOMBRE": "12\" Pepp&Cheess",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 244,
+        "NOMBRE": "Eventos",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 452,
+        "NOMBRE": "Doble Sabor 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1027,
+        "NOMBRE": "Niños Comen Gratis",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 38,
+        "NOMBRE": "G. Breadsticks parm",
+        "DESCRIPCION": "G. Breadsticks parm",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 422,
+        "NOMBRE": "14\" ChkBBQ",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 220,
+        "NOMBRE": "cinnaroll y cinnapie",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 454,
+        "NOMBRE": "PapaMania 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 279,
+        "NOMBRE": "14\" Vegetariana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 125,
+        "NOMBRE": "Jarra",
+        "DESCRIPCION": "Jarra",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 361,
+        "NOMBRE": "14\" Margarita",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 39,
+        "NOMBRE": "Pastas",
+        "DESCRIPCION": "Pastas",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 597,
+        "NOMBRE": "postres 4pc",
+        "DESCRIPCION": "postres 4pc Rolls/Knots",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 554,
+        "NOMBRE": "Pepperoncini",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 129,
+        "NOMBRE": "Adicionales $2.00",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 546,
+        "NOMBRE": "PapaSummer14\" PR",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 464,
+        "NOMBRE": "CR 14\" Classic Peppe",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 722,
+        "NOMBRE": "Mega Dúo Res TR 14\"",
+        "DESCRIPCION": "Mega Dúo Res TR 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 330,
+        "NOMBRE": "CR Pizza 8\" CYO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 235,
+        "NOMBRE": "12\"+MITADAES",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 662,
+        "NOMBRE": "PIZZA 16\" PR",
+        "DESCRIPCION": "PIZZA 16\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 34,
+        "NOMBRE": "2x1 12\"",
+        "DESCRIPCION": "Pizzas 2x1 par a16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1403,
+        "NOMBRE": "MEGA DUO 14\"",
+        "DESCRIPCION": "MEGA DUO 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 349,
+        "NOMBRE": "Pizza - 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 556,
+        "NOMBRE": "14\" Six Cheese",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 98,
+        "NOMBRE": "Cupon H ComboKids+Br",
+        "DESCRIPCION": "ComboKids",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 87,
+        "NOMBRE": "PIZZA12 Promocritica",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 320,
+        "NOMBRE": "CR Pizza 16\" Clasica",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 210,
+        "NOMBRE": "CINNAMON KNOTS",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 712,
+        "NOMBRE": "PIZZAS RESUELVE 14",
+        "DESCRIPCION": "PIZZAS RESUELVE 14",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 29,
+        "NOMBRE": "PIZZAS12",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 724,
+        "NOMBRE": "Resuelve ATC 12",
+        "DESCRIPCION": "Resuelve ATC 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 767,
+        "NOMBRE": "50% OFF 14\" TR",
+        "DESCRIPCION": "50% OFF 14\" TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 457,
+        "NOMBRE": "Classic 12\"",
+        "DESCRIPCION": "Classic 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 463,
+        "NOMBRE": "2x1 ToGo 12\"",
+        "DESCRIPCION": "Pizzas 2x1 To Go 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 310,
+        "NOMBRE": "CR F-58",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 332,
+        "NOMBRE": "Super Duo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 186,
+        "NOMBRE": "Pizza 8\"",
+        "DESCRIPCION": "Pizza 8\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 613,
+        "NOMBRE": "14\"/TH PR",
+        "DESCRIPCION": "14\"/TH PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 607,
+        "NOMBRE": "Vegan Fest 12",
+        "DESCRIPCION": "Vegan Fest 12",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 988,
+        "NOMBRE": "Game Station Entrada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 564,
+        "NOMBRE": "BebCR2+2.5 Litros",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 45,
+        "NOMBRE": "bebida kids",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 191,
+        "NOMBRE": "PIZZA 14 14TH SIGNAT",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 370,
+        "NOMBRE": "12\" Italiana",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 413,
+        "NOMBRE": "3-2-1 Ing 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 344,
+        "NOMBRE": "CR acompa QUATERBACK",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 682,
+        "NOMBRE": "PIZZA TR 12 PR",
+        "DESCRIPCION": "PIZZA Tradicional 12 PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 442,
+        "NOMBRE": "PapaSummer14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 601,
+        "NOMBRE": "Pizza 8\" DYN",
+        "DESCRIPCION": "Pizza 8\" Desayuno",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 716,
+        "NOMBRE": "Resuelve 14\" ATC",
+        "DESCRIPCION": "Resuelve 14\" ATC",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 328,
+        "NOMBRE": "CR Combo Premium",
+        "DESCRIPCION": "CR Combo Premium",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 476,
+        "NOMBRE": "Pizza 14\" Clasicas",
+        "DESCRIPCION": "Pizzas de masa tradicional",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 606,
+        "NOMBRE": "Club Pass 30%",
+        "DESCRIPCION": "especialidades Uber 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 436,
+        "NOMBRE": "12\" Philly",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 714,
+        "NOMBRE": "14\" CL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 388,
+        "NOMBRE": "FutbolMania 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 748,
+        "NOMBRE": "2x1 Tac/Coles 14\"",
+        "DESCRIPCION": "2x1 Tac/Coles 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 151,
+        "NOMBRE": "Bebidas 2ltrs",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 763,
+        "NOMBRE": "PIZZATON 2990",
+        "DESCRIPCION": "PIZZATON 2990",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 701,
+        "NOMBRE": "Pizza 8\" PR",
+        "DESCRIPCION": "Pizza 8\" PREMIUM",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 75,
+        "NOMBRE": "CINNAMON ROLL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1028,
+        "NOMBRE": "Niños Comen Gratis2",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 44,
+        "NOMBRE": "PIZZA KIDS",
+        "DESCRIPCION": "PIZZA KIDS",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 656,
+        "NOMBRE": "Pizza12\"14\" 16\" y TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 660,
+        "NOMBRE": "PIZZA 14\" PR",
+        "DESCRIPCION": "PIZZA 14\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 300,
+        "NOMBRE": "CR Pepperoni Rolls",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 293,
+        "NOMBRE": "Pizza 8\" TH",
+        "DESCRIPCION": "Pizza 8\" TH",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 68,
+        "NOMBRE": "pizza7.99",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 92,
+        "NOMBRE": "Pizza12\"14\"14TH\"16cu",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 145,
+        "NOMBRE": "Pizza 8\" Miercoles",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 626,
+        "NOMBRE": "NiñosGratisAniver 2",
+        "DESCRIPCION": "Niños comen Gratis Aniver 2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 267,
+        "NOMBRE": "12\" CheeseStick",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 616,
+        "NOMBRE": "12\" Peya60%",
+        "DESCRIPCION": "12\" Peya60%",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 469,
+        "NOMBRE": "AGG 14\" CL",
+        "DESCRIPCION": "AGG 14\" CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 402,
+        "NOMBRE": "Papa Special 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 55,
+        "NOMBRE": "entrada promo",
+        "DESCRIPCION": "entrada promo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 555,
+        "NOMBRE": "Doble 2x1 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 58,
+        "NOMBRE": "PizzaDay",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 486,
+        "NOMBRE": "PapaMania 12\"",
+        "DESCRIPCION": "PapaMania 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 74,
+        "NOMBRE": "GARLIC PERSONAL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 674,
+        "NOMBRE": "PIZZA TR14\" PR",
+        "DESCRIPCION": "SOLO PIZZA TR 14\" PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1018,
+        "NOMBRE": "P Mes Abril 14\"14TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 158,
+        "NOMBRE": "Pizza 14y14thcomb fa",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1024,
+        "NOMBRE": "Cup Ajo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 265,
+        "NOMBRE": "UE PizzaMes 12\"TR",
+        "DESCRIPCION": "UE PizzaMes 12\"TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 263,
+        "NOMBRE": "12\" Garlic Parmesan",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 324,
+        "NOMBRE": "CR Nov P Mes M",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 679,
+        "NOMBRE": "PIZZA TH 12  CL",
+        "DESCRIPCION": "PIZZA TH 12  CL",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 304,
+        "NOMBRE": "CR Pizza 12\" Mediana",
+        "DESCRIPCION": "CR Pizza 12\" Mediana",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 116,
+        "NOMBRE": "Pizza 14+bebida",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 192,
+        "NOMBRE": "Alitas Comb Fam",
+        "DESCRIPCION": "Alitas Comb Fam",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 255,
+        "NOMBRE": "14\" Masa Rustica",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 998,
+        "NOMBRE": "Todo \"No Bebida, BQ\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 578,
+        "NOMBRE": "Pizza d martes",
+        "DESCRIPCION": "Pizza d martes",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 377,
+        "NOMBRE": "Postres Premium",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 653,
+        "NOMBRE": "Pizza - 14\"SC PR",
+        "DESCRIPCION": "Pizza - 14\"SC PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 642,
+        "NOMBRE": "Pizza 12\" FoodCourt",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 258,
+        "NOMBRE": "Bebida 600ml",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 109,
+        "NOMBRE": "Pizza 15\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 768,
+        "NOMBRE": "50% OFF Burger Pizza",
+        "DESCRIPCION": "50% OFF Burger Pizza 14\" TR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 685,
+        "NOMBRE": "Super3x2 12\"14\" 16\"",
+        "DESCRIPCION": "Super 3x2 12\"14\" 16\" todas masas",
+        "Check Maximo": 3
+    },
+    {
+        "ID": 747,
+        "NOMBRE": "Coca sin 2Lts",
+        "DESCRIPCION": "Coca sin 2Lts",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 295,
+        "NOMBRE": "Cmb Pizza 14 Lindora",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 23,
+        "NOMBRE": "Pizza Spicy",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 736,
+        "NOMBRE": "DuoLoc10 OLO-WP",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 397,
+        "NOMBRE": "2-1 Ing 14\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 667,
+        "NOMBRE": "PIZZA 12 ATC CL+PR",
+        "DESCRIPCION": "PIZZA 12 ATC CL+PR",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 524,
+        "NOMBRE": "BigCombo 14",
+        "DESCRIPCION": "BigCombo 14",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 497,
+        "NOMBRE": "14\" Hawa/Marga",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 746,
+        "NOMBRE": "CheeseS Mega Box",
+        "DESCRIPCION": "CheeseS Mega Box",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 108,
+        "NOMBRE": "Pizza 14\" TH",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 118,
+        "NOMBRE": "Pizza 16\" Signature",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 240,
+        "NOMBRE": "16\" Creada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 997,
+        "NOMBRE": "Mitades e Ingredient",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 32,
+        "NOMBRE": "2x1 16\"",
+        "DESCRIPCION": "Pizzas 2x1 par a16\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 287,
+        "NOMBRE": "12\" ST Jul SP",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 686,
+        "NOMBRE": "Super 3x2",
+        "DESCRIPCION": "Super 3x2",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 251,
+        "NOMBRE": "14\" 1 ing",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 568,
+        "NOMBRE": "doble 2x1 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 403,
+        "NOMBRE": "Doble Sabor 12\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 134,
+        "NOMBRE": "Pizza Corazon",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 15,
+        "NOMBRE": "Olo",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 264,
+        "NOMBRE": "12\" Signat y Special",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 115,
+        "NOMBRE": "16\" Ilimitada",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1009,
+        "NOMBRE": "Todos menos LTO",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 54,
+        "NOMBRE": "Bebida Especial",
+        "DESCRIPCION": "promocion especial",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 491,
+        "NOMBRE": "12 12TH Super Pepper",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 583,
+        "NOMBRE": "Pizza d domingo",
+        "DESCRIPCION": "Pizza d domingo",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 3,
+        "NOMBRE": "Extras",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 340,
+        "NOMBRE": "CR Brownie o Galleta",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 738,
+        "NOMBRE": "Yuplon - 12\"",
+        "DESCRIPCION": "Yuplon - 12\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 647,
+        "NOMBRE": "PIZZA 12 BQ",
+        "DESCRIPCION": "PIZZA 12 BQ",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 756,
+        "NOMBRE": "Yuplon 14\"BQ 2ing",
+        "DESCRIPCION": "Yuplon 14\"BQ 2ing",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 590,
+        "NOMBRE": "Papa Flash 14\"",
+        "DESCRIPCION": "Papa Flash 14\"",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1112,
+        "NOMBRE": "MEGABANQUETE",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 110,
+        "NOMBRE": "Pizza - 16\"",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 414,
+        "NOMBRE": "Doble Sabor 14\"SC",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 618,
+        "NOMBRE": "Papadias CL",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 120,
+        "NOMBRE": "Wings 8",
+        "DESCRIPCION": "Wings 8",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 237,
+        "NOMBRE": "Bebidas 1 Lt + Jarra",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 281,
+        "NOMBRE": "14 / 14TH Spec Sign",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 196,
+        "NOMBRE": "Combo kids",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 229,
+        "NOMBRE": "14\"+14\"TH+Mitades",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 213,
+        "NOMBRE": "Postre Lunch Pack",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 9,
+        "NOMBRE": "Promociones",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 338,
+        "NOMBRE": "CR Super PP 8",
+        "DESCRIPCION": "CR Super PP 8",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 168,
+        "NOMBRE": "Alitas o Bacon Chees",
+        "DESCRIPCION": "Alitas o Bacon Chees",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 1004,
+        "NOMBRE": "CheeseSticks",
+        "DESCRIPCION": "",
+        "Check Maximo": 999
+    },
+    {
+        "ID": 249,
+        "NOMBRE": "Soda Combo Luch",
+        "DESCRIPCION": "Soda Combo Luch",
+        "Check Maximo": 999
+    }
+]
